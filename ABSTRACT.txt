@@ -1,0 +1,27 @@
+public  class Main{
+    public static void main(String[]args){
+        Jasmine j1= new Jasmine();
+        j1.Smell();
+        j1.makeSmells();
+    }
+}
+     abstract class Flower{
+          void Smell(){
+        System.out.println("Jasmine") ; 
+          }
+     }
+    class Jasmine extends Flower{
+        void makeSmells(){
+            System.out.println("Smells good");
+        }
+    }
+     
+
+                       ----------------------------------------------------------------------------------------   
+
+OUTPUT:
+
+Jasmine
+Smells good
+
+=== Code Execution Successful ===
